@@ -1,7 +1,7 @@
 #!/bin/sh
 set -e
 
-BASE="https://raw.githubusercontent.com/tarek1902/THAMER-PANEL/refs/heads/main"
+BASE="https://raw.githubusercontent.com/tarek1902/THAMER-PANEL/refs/heads/main/THAMER-TOOLSE/"
 IPK="enigma2-plugin-extensions-smarttranslator.ipk"
 DEB="enigma2-plugin-extensions-smarttranslator.deb"
 
