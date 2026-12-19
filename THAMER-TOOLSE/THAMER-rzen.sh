@@ -1,9 +1,9 @@
 #!/bin/sh
 set -e
 
-BASE="https://raw.githubusercontent.com/tarek1902/THAMER-PANEL/refs/heads/main/THAMER-TOOLSE/"
-IPK="enigma2-plugin-extensions-thamerpanel_v1.0_all.ipk"
-DEB="enigma2-plugin-extensions-thamerpanel_v1.0_all.deb"
+BASE="https://gitlab.com/hanfy1971/plugin/-/raw/main/THAMER-TOOLES/"
+IPK="enigma2-plugin-skins-thamerzen.ipk"
+DEB="enigma2-plugin-skins-thamerzen.deb"
 
 if command -v opkg >/dev/null 2>&1; then
     wget -qO "/tmp/$IPK" "$BASE/$IPK"
