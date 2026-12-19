@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/bin/s
 set -e
 
 BASE="https://gitlab.com/hanfy1971/plugin/-/raw/main/THAMER-TOOLES/"
